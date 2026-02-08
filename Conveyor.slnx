@@ -1,0 +1,27 @@
+<Solution>
+    <Folder Name="/solution-items/">
+        <File Path="CLAUDE.md"/>
+        <File Path="docs/conveyor-project-spec.md"/>
+        <File Path="Directory.Packages.Props"/>
+        <File Path="Directory.Build.props"/>
+        <File Path="docker-compose.yml"/>
+        <File Path="README.md"/>
+        <File Path=".gitignore"/>
+    </Folder>
+    <Folder Name="/apps/">
+        <Project Path="apps/Api/Api.csproj"/>
+        <Project Path="apps/Worker/Worker.csproj"/>
+    </Folder>
+    <Folder Name="/libs/">
+        <Project Path="libs/Core/Core.csproj"/>
+        <Project Path="libs/Application/Application.csproj"/>
+        <Project Path="libs/Infrastructure.MessageBus/Infrastructure.MessageBus.csproj"/>
+        <Project Path="libs/Infrastructure.Persistence/Infrastructure.Persistence.csproj"/>
+        <Project Path="libs/Infrastructure.Notifications/Infrastructure.Notifications.csproj"/>
+    </Folder>
+    <Folder Name="/tests/"/>
+    <Folder Name="/tests/UnitTests/">
+        <Project Path="tests/Api.Tests/Api.Tests.csproj"/>
+        <Project Path="tests/Core.Tests/Core.Tests.csproj"/>
+    </Folder>
+</Solution>

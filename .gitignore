@@ -1,0 +1,35 @@
+# Build
+bin/
+obj/
+out/
+
+# .NET
+*.dll
+*.pdb
+*.MSBuild.*
+
+# User files
+*.user
+*.suo
+
+# IDEs
+.vs/
+.vscode/
+.idea/
+
+# Database
+*.db
+*.db-shm
+*.db-wal
+
+# Claude Code
+CLAUDE.md
+/docs
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+dist/

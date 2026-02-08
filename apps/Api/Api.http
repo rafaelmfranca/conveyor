@@ -1,0 +1,35 @@
+@Api_HostAddress = http://localhost:5165
+
+### Health Check
+GET {{Api_HostAddress}}/health
+Accept: application/json
+
+###
+
+### Get All Jobs
+GET {{Api_HostAddress}}/api/jobs
+Accept: application/json
+
+###
+
+### Create a Job - Test
+POST {{Api_HostAddress}}/api/jobs
+Content-Type: application/json
+
+{
+  "name": "Test MassTransit Job",
+  "type": "TestWork",
+  "payload": {
+    "message": "Hello MassTransit!"
+  },
+  "maxAttempts": 3
+}
+
+###
+
+### Get Job by ID (replace {jobId} with actual GUID from create response)
+@jobId = e62b257a-5693-4c43-8d10-47ea85675a0e
+GET {{Api_HostAddress}}/api/jobs/{{jobId}}
+Accept: application/json
+
+###
